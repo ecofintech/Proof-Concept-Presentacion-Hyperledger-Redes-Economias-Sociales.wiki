@@ -6,7 +6,7 @@
  </p>
 
 
-Se presenta una solución para las bases de datos y sistemas de moneda social y redes de intercambio de tiempo, bienes y servicios usando la tecnología Blockchain DLT (Distributed Ledger Technology) de Hyperledger Fabric. 
+Se presenta una solución conceptual para bases de datos y sistemas de moneda social y redes de intercambio de tiempo, bienes y servicios usando la tecnología Blockchain DLT (Distributed Ledger Technology) de Hyperledger Fabric. 
 [Video de presentación](https://nubo.komun.org/s/ingmyAJ6EXm7Qaq)
 
 
