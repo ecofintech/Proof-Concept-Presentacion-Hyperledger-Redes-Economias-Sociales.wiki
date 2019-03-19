@@ -9,6 +9,10 @@
 Se presenta una solución conceptual para bases de datos y sistemas de moneda social y redes de intercambio de tiempo, bienes y servicios usando la tecnología Blockchain DLT (Distributed Ledger Technology) de Hyperledger Fabric. 
 [Video de presentación](https://nubo.komun.org/s/ingmyAJ6EXm7Qaq)
 
+Despliegue en Hyperledger Composer:
+
+
+![](https://steemitimages.com/p/RGgukq5E6HBM2jscGd4Sszpv94XxHH2uqxMY9z21vaqHt1UaFX1Mf68Hz6HtPzNqSqiqCgvePRcWwdAwMUgT9ukZ3Usqx8eDBeDWtyRPTceaoUb9iRNtgPNaZhJ2sxr?format=match&mode=fit&width=640)
 
 Tarea M5T3 para el Módulo 5: Programación en Hyperledger del Máster en Blockchain Aplicado: Programación, Fiscalidad y Criptoeconomía de la Universidad Europea Miguel Cervantes y Campus Internacional Blockchain.
 
