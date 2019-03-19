@@ -17,5 +17,5 @@ Tarea M5T3 para el Módulo 5: Programación en Hyperledger del Máster en Blockc
 
 [Wikipedia: Economía Social](https://es.wikipedia.org/wiki/Econom%C3%ADa_social)
 
-[Mapo.komun.org: Mapa mundial de proyectos y redes de economía social y alternativa](https://mapo.komun.org/?l=en&lat=16.80454&lon=11.95313&zoom=2)
+[Mapo: Mapa de proyectos y redes de economía social y alternativa](https://mapo.komun.org/?l=en&lat=16.80454&lon=11.95313&zoom=2)
 
